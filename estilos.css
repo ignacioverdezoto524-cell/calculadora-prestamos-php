@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.contenedor {
+    background: white;
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.encabezado {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.encabezado h1 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.encabezado p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.boton {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.resultados {
+    margin-top: 30px;
+    padding: 25px;
+    background: #eff6ff;
+    border-radius: 12px;
+}
+
+.resultados h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.resultado-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #dbeafe;
+    color: #334155;
+}
+
+.resultado-item strong {
+    color: #1e40af;
+    text-align: right;
+}
+
+.cuota {
+    margin-top: 15px;
+    background: #dbeafe;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cuota p {
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.cuota h3 {
+    color: #1d4ed8;
+    font-size: 28px;
+}
+
+.pie {
+    text-align: center;
+    margin-top: 25px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+@media (min-width: 600px) {
+    .formulario {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .formulario .boton {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        padding: 22px;
+    }
+
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+    .resultado-item {
+        font-size: 14px;
+    }
+}
